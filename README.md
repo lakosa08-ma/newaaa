@@ -14,7 +14,9 @@ npm run dev
 
 The project source is in `subaxis/`. The workflow in `.github/workflows/deploy.yml` builds it and deploys it to GitHub Pages on every push to `main`.
 
-Expected site address: <https://lakosa08-ma.github.io/newaaa/>
+Expected site address: <https://subaxis.runs-on.dev/>
+
+The site uses `subaxis.runs-on.dev` as its custom domain and is served over HTTPS.
 
 The first workflow run configures Pages to use GitHub Actions. Open the repository's **Actions** tab to see deployment status.
 
